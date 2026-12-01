@@ -1,0 +1,24 @@
+{
+  "name": "SPIDER CRASHER",
+  "version": "1.0.0",
+  "description": "Multi-session WhatsApp stress engine built on Linux",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "clean": "rm -rf sessions/*"
+  },
+  "keywords": ["whatsapp", "baileys", "bot", "stress", "load"],
+  "author": "Shayan Javaid",
+  "license": "MIT",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "axios": "^1.7.4",
+    "chalk": "4.1.2",
+    "fs-extra": "^11.2.0",
+    "moment": "^2.30.1",
+    "pino": "^9.3.2",
+    "qrcode": "^1.5.4"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
