@@ -13,7 +13,7 @@
   <pre>
    💀🕸️🏷️   💀🕸️🏷️    💀🕸️🏷️
       ╔══════════════════╗
-         SPIDER CRASHER
+       SPIDER CRASHER
       ╚══════════════════╝
   </pre>
 </div>
