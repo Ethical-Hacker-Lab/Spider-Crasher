@@ -7,8 +7,8 @@ const CONFIG = {
   BANNER_NAME: "SPIDER CRASHER",
   BANNER_TAGLINE: "CRASHER",
 
-  BOT_NUMBER: "923128926259",
-  OWNER_ID: ["923285322873@s.whatsapp.net"],
+  BOT_NUMBER: "92*********",
+  OWNER_ID: ["923*******@s.whatsapp.net"],
 
   PAIRING: false,
 
